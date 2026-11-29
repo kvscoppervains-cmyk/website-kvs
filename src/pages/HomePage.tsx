@@ -30,6 +30,7 @@ export const HomePage: React.FC = () => {
       "image": `${COMPANY_CONFIG.siteUrl}/og-image.jpg`,
       "description": "Professional residential, commercial and industrial AC & HVAC repair, installation, maintenance & AMC services in Gurugram and Delhi NCR.",
       "telephone": COMPANY_CONFIG.phone,
+      "email": COMPANY_CONFIG.email,
       "priceRange": "₹₹",
       "founder": {
         "@type": "Person",

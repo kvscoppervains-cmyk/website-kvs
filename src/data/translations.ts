@@ -208,6 +208,8 @@ export const translations = {
       whatsappNow: "Chat on WhatsApp",
       directPhone: "Direct Phone Support",
       directPhoneDesc: "Immediate assistance during business hours",
+      emailSupport: "Official Email Inquiries",
+      emailSupportDesc: "Send tenders, inquiries, or service specifications",
       workshopAddress: "Workshop & Office",
       validation: {
         nameRequired: "Please enter your full name.",
@@ -450,6 +452,8 @@ export const translations = {
       whatsappNow: "व्हाट्सएप पर चैट करें",
       directPhone: "सीधी फोन सहायता",
       directPhoneDesc: "कार्यकाल के दौरान तुरंत बातचीत",
+      emailSupport: "आधिकारिक ईमेल पूछताछ",
+      emailSupportDesc: "टेंडर, प्रस्ताव या सर्विस विवरण ईमेल करें",
       workshopAddress: "वर्कशॉप एवं कार्यालय",
       validation: {
         nameRequired: "कृपया अपना पूरा नाम दर्ज करें।",

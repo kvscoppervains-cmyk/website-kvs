@@ -121,6 +121,7 @@ export const ServiceDetailPage: React.FC = () => {
         "@type": "HVACBusiness",
         "name": COMPANY_CONFIG.name,
         "telephone": COMPANY_CONFIG.phone,
+        "email": COMPANY_CONFIG.email,
         "url": COMPANY_CONFIG.siteUrl,
         "image": `${COMPANY_CONFIG.siteUrl}${info.image}`
       },

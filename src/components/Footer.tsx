@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Phone, MapPin, MessageSquare, ArrowUp } from 'lucide-react';
+import { Phone, MapPin, MessageSquare, ArrowUp, Mail } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { COMPANY_CONFIG, getWhatsAppBookingUrl } from '../data/config';
 
@@ -153,6 +153,13 @@ export const Footer: React.FC = () => {
                 <Phone className="w-4 h-4 text-blue-600 shrink-0" />
                 <a href={`tel:${COMPANY_CONFIG.phoneRaw}`} className="text-navy-900 font-bold hover:text-blue-600">
                   {COMPANY_CONFIG.phoneDisplay}
+                </a>
+              </li>
+
+              <li className="flex items-center gap-2">
+                <Mail className="w-4 h-4 text-blue-600 shrink-0" />
+                <a href={`mailto:${COMPANY_CONFIG.email}`} className="text-slate-600 hover:text-blue-600 font-medium">
+                  {COMPANY_CONFIG.email}
                 </a>
               </li>
 

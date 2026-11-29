@@ -2,6 +2,7 @@ export const COMPANY_CONFIG = {
   name: "KVS Cooper Vains Integrated Solutions",
   shortName: "KVS Cooper Vains",
   siteUrl: "https://kvscoopervains.com",
+  email: "kvscoppervains@gmail.com",
   phone: "+91 7982890653",
   phoneRaw: "+917982890653",
   phoneDisplay: "+91 79828 90653",

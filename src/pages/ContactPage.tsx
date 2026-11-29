@@ -1,7 +1,7 @@
 import React, { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useReducedMotion } from 'framer-motion';
-import { Phone, MessageSquare, MapPin, Navigation } from 'lucide-react';
+import { Phone, MessageSquare, MapPin, Navigation, Mail } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { COMPANY_CONFIG, getWhatsAppBookingUrl } from '../data/config';
 import { EnquiryForm } from '../components/EnquiryForm';
@@ -23,6 +23,7 @@ export const ContactPage: React.FC = () => {
         "@type": "HVACBusiness",
         "name": COMPANY_CONFIG.name,
         "telephone": COMPANY_CONFIG.phone,
+        "email": COMPANY_CONFIG.email,
         "url": COMPANY_CONFIG.siteUrl,
         "address": {
           "@type": "PostalAddress",
@@ -41,6 +42,7 @@ export const ContactPage: React.FC = () => {
         "contactPoint": {
           "@type": "ContactPoint",
           "telephone": COMPANY_CONFIG.phone,
+          "email": COMPANY_CONFIG.email,
           "contactType": "customer service",
           "areaServed": "IN",
           "availableLanguage": ["English", "Hindi"]
@@ -185,6 +187,33 @@ export const ContactPage: React.FC = () => {
                       <MessageSquare className="w-3.5 h-3.5" />
                       <span>{t.contact.whatsappNow}</span>
                     </motion.a>
+                  </div>
+                </div>
+              </motion.div>
+
+              {/* Official Email Card */}
+              <motion.div
+                variants={fadeInUp(0.12, 16)}
+                whileHover={shouldReduceMotion ? {} : { y: -4 }}
+                className="bg-slate-50 rounded-3xl p-6 border border-slate-200/90 shadow-sm hover:shadow-md transition-all"
+              >
+                <div className="flex items-start gap-4">
+                  <div className="w-12 h-12 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+                    <Mail className="w-6 h-6" />
+                  </div>
+                  <div>
+                    <h3 className="text-xs font-bold text-navy-900 uppercase tracking-wider">
+                      {t.contact.emailSupport}
+                    </h3>
+                    <p className="text-xs text-slate-500 mt-0.5">
+                      {t.contact.emailSupportDesc}
+                    </p>
+                    <a
+                      href={`mailto:${COMPANY_CONFIG.email}`}
+                      className="text-sm sm:text-base font-bold text-blue-600 hover:text-blue-700 mt-2 inline-block font-mono whitespace-nowrap"
+                    >
+                      {COMPANY_CONFIG.email}
+                    </a>
                   </div>
                 </div>
               </motion.div>

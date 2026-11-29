@@ -201,50 +201,36 @@ export const Navbar: React.FC = () => {
 
           {/* Right Action: Language Switcher + Call Icon + Booking Pill CTA */}
           <div className="flex items-center gap-2.5 sm:gap-3 shrink-0">
-            {/* EN / हिंदी switcher with animated active pill */}
+            {/* EN / हिंदी switcher */}
             <div
-              className={`relative inline-flex rounded-full p-0.5 text-[11px] font-semibold border ${
-                isScrolled ? 'bg-slate-100 border-slate-200' : 'bg-white/10 border-white/10'
+              className={`inline-flex items-center rounded-full p-1 text-[11px] font-semibold border transition-colors ${
+                isScrolled ? 'bg-slate-100/90 border-slate-200' : 'bg-white/10 border-white/15'
               }`}
             >
               <button
                 type="button"
                 onClick={() => setLanguage('en')}
-                className={`relative z-10 px-2.5 py-0.5 rounded-full transition-colors whitespace-nowrap cursor-pointer ${
+                className={`min-w-[32px] px-2.5 py-0.5 rounded-full text-center transition-all duration-150 whitespace-nowrap cursor-pointer ${
                   language === 'en'
-                    ? 'text-white font-bold'
+                    ? 'bg-blue-600 text-white font-bold shadow-xs'
                     : isScrolled
                     ? 'text-slate-600 hover:text-navy-900'
                     : 'text-slate-300 hover:text-white'
                 }`}
               >
-                {language === 'en' && (
-                  <motion.div
-                    layoutId="langPill"
-                    transition={{ type: 'spring', stiffness: 450, damping: 30 }}
-                    className="absolute inset-0 bg-blue-600 rounded-full -z-10 shadow-sm"
-                  />
-                )}
                 EN
               </button>
               <button
                 type="button"
                 onClick={() => setLanguage('hi')}
-                className={`relative z-10 px-2.5 py-0.5 rounded-full transition-colors whitespace-nowrap cursor-pointer ${
+                className={`min-w-[32px] px-2.5 py-0.5 rounded-full text-center transition-all duration-150 whitespace-nowrap cursor-pointer ${
                   language === 'hi'
-                    ? 'text-white font-bold'
+                    ? 'bg-blue-600 text-white font-bold shadow-xs'
                     : isScrolled
                     ? 'text-slate-600 hover:text-navy-900'
                     : 'text-slate-300 hover:text-white'
                 }`}
               >
-                {language === 'hi' && (
-                  <motion.div
-                    layoutId="langPill"
-                    transition={{ type: 'spring', stiffness: 450, damping: 30 }}
-                    className="absolute inset-0 bg-blue-600 rounded-full -z-10 shadow-sm"
-                  />
-                )}
                 हिंदी
               </button>
             </div>
@@ -271,7 +257,7 @@ export const Navbar: React.FC = () => {
               onClick={() => openBookingModal()}
               whileHover={shouldReduceMotion ? {} : { scale: 1.04 }}
               whileTap={shouldReduceMotion ? {} : { scale: 0.96 }}
-              className="px-4 sm:px-5 py-2 rounded-full text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 shadow-md transition-colors whitespace-nowrap cursor-pointer"
+              className="min-w-[125px] text-center px-4 sm:px-5 py-2 rounded-full text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 shadow-md transition-colors whitespace-nowrap cursor-pointer"
             >
               {t.nav.bookService}
             </motion.button>
