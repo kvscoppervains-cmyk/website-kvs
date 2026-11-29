@@ -172,9 +172,23 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-          <div>
-            © {new Date().getFullYear()} {COMPANY_CONFIG.name}. {t.footer.copyright}
+        <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+          <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-3 text-center sm:text-left">
+            <span>
+              © {new Date().getFullYear()} {COMPANY_CONFIG.name}. {t.footer.copyright}
+            </span>
+            <span className="hidden sm:inline text-slate-300">•</span>
+            <span className="text-slate-500">
+              Website by{' '}
+              <a
+                href="https://wa.me/918969698999?text=Hi%20Prajana%20Business%20Sol.%2C%20I%20saw%20KVS%20Cooper%20Vains%20website%20developed%20by%20you%20and%20would%20like%20to%20inquire%20about%20your%20services."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-slate-700 hover:text-blue-600 underline decoration-slate-300 hover:decoration-blue-500 underline-offset-2 transition-colors"
+              >
+                Prajana Business Sol.
+              </a>
+            </span>
           </div>
 
           <div className="flex items-center gap-5">
